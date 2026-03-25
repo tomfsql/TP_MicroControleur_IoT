@@ -47,7 +47,7 @@ int main() {
         uBit.sleep(250);
 
         // BLANC (R=255, G=255, B=255)
-        neopixel_set_color(&m_strip, 0, 255, 255, 255);
+        neopixel_set_color(&m_strip, 0, 0, 255, 0);
         neopixel_show(&m_strip);
         uBit.sleep(250);
 
